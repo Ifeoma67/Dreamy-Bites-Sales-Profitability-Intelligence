@@ -67,7 +67,7 @@ Product profitability, order volume, quantities sold, profit margin and monthly 
 - Monitor sales growth, profitability and concentration together rather than relying on volume alone.
 
 ## Data Governance & Limitations
-This is a supplied business case study. Gross profit excludes other operating expenses; revenue assumes the supplied pricing applies throughout the period. Figures are rounded where appropriate. The gauge endpoints are interpreted as targets, not independently verified targets. Historical patterns do not establish causation. Raw customer data and the original Power BI model are withheld from this public-ready pack because they may contain contact details or confidential notes; source redistribution permissions should be checked.
+This is a business case study. Gross profit excludes other operating expenses; revenue assumes the supplied pricing applies throughout the period. Figures are rounded where appropriate. The gauge endpoints are interpreted as targets. Historical patterns do not establish causation. Raw customer data and the original Power BI model are withheld from this public-ready pack because they may contain contact details or confidential notes; source redistribution permissions should be checked.
 
 ## Business Value
 Demonstrates how fragmented operational and financial data can be integrated into business intelligence, with methods transferable across retail, finance and healthcare.
